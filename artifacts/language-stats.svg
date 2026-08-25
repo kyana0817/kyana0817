@@ -27,11 +27,11 @@
     $
   </text>
   <text x="35" y="70" class="terminal-text command" font-size="16">
-    analyze --repos=102
+    analyze --repos=103
   </text>
   
   <text x="20" y="100" class="terminal-text output" font-size="14" opacity="0.7">
-    Analyzing 102 repositories...
+    Analyzing 103 repositories...
   </text>
   
   <line x1="20" y1="115" x2="580" y2="115" stroke="#44475a" stroke-width="1"/>
@@ -41,10 +41,10 @@
   </text>
   
   <rect x="200" y="133" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="133" width="133.15295852730623" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="133" width="140.9500620500435" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="145" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    38.0%
+    40.3%
   </text>
 
   <text x="20" y="180" class="terminal-text output" font-size="15">
@@ -52,10 +52,10 @@
   </text>
   
   <rect x="200" y="168" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="168" width="55.75822274337466" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="168" width="53.921737626059645" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="180" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    15.9%
+    15.4%
   </text>
 
   <text x="20" y="215" class="terminal-text output" font-size="15">
@@ -63,10 +63,10 @@
   </text>
   
   <rect x="200" y="203" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="203" width="36.85859229175774" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="203" width="35.49474838660518" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="215" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    10.5%
+    10.1%
   </text>
 
   <text x="20" y="250" class="terminal-text output" font-size="15">
@@ -74,10 +74,10 @@
   </text>
   
   <rect x="200" y="238" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="238" width="32.64170020792771" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="238" width="31.433890003728624" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="250" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    9.3%
+    9.0%
   </text>
 
   <text x="20" y="285" class="terminal-text output" font-size="15">
@@ -85,10 +85,10 @@
   </text>
   
   <rect x="200" y="273" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="273" width="22.98350327716388" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="273" width="22.133066271445053" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="285" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    6.6%
+    6.3%
   </text>
 
   <text x="20" y="320" class="terminal-text output" font-size="15">
@@ -96,10 +96,10 @@
   </text>
   
   <rect x="200" y="308" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="308" width="19.79875891929473" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="308" width="19.06616402071791" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="320" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    5.7%
+    5.4%
   </text>
 
   <text x="20" y="355" class="terminal-text output" font-size="15">
@@ -107,10 +107,10 @@
   </text>
   
   <rect x="200" y="343" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="343" width="14.654136957302825" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="343" width="14.111903677846918" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="355" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    4.2%
+    4.0%
   </text>
 
   <text x="20" y="390" class="terminal-text output" font-size="15">
@@ -118,10 +118,10 @@
   </text>
   
   <rect x="200" y="378" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="378" width="7.336715779806756" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="378" width="7.0652421700464725" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="390" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
-    2.1%
+    2.0%
   </text>
 
   <text x="20" y="425" class="terminal-text output" font-size="15">
@@ -129,7 +129,7 @@
   </text>
   
   <rect x="200" y="413" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="413" width="5.722779045348477" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="413" width="5.511024422172633" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="425" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
     1.6%
@@ -140,7 +140,7 @@
   </text>
   
   <rect x="200" y="448" width="350" height="16" class="bar-bg" rx="2"/>
-  <rect x="200" y="448" width="4.641146339343737" height="16" class="bar-fill" rx="2"/>
+  <rect x="200" y="448" width="4.469414356262807" height="16" class="bar-fill" rx="2"/>
   
   <text x="565" y="460" class="terminal-text percentage" font-size="15" text-anchor="end" font-weight="bold">
     1.3%
